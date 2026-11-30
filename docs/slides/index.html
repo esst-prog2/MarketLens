@@ -74,6 +74,20 @@ em{font-style:normal;color:var(--green)}
 .tl span{display:block;font-size:21px;color:var(--muted);margin-top:8px}
 .tl.lock{border-color:var(--green);background:rgba(95,214,166,.07)}
 .arr{text-align:center;font-size:44px;color:var(--violet)}
+#s3 .timeline{margin-top:34px}
+#s3 .tl{min-height:0;padding:22px 26px}
+#s3 .tl strong{font-size:28px}
+#s3 .tl span{font-size:19px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px}
+.tc{padding:26px 28px;border-radius:20px;background:var(--panel);border:2px solid var(--line)}
+.tc small{display:block;font-size:18px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.tc .tbig{font-size:58px;font-weight:800;letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+.tc.ok{border-color:var(--green);background:rgba(95,214,166,.07)}
+.tc.ok .tbig{color:var(--green)}
+.tc p{font-size:22px;color:var(--muted);line-height:1.35}
+.tc p b{color:var(--ink)}
+.meter{margin-top:16px;height:14px;border-radius:999px;background:#232a40;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--green);border-radius:999px}
 .proof{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;margin-top:44px}
 .big{font-size:150px;font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--green)}
 .big small{font-size:56px;color:var(--muted);letter-spacing:-.02em}
@@ -170,20 +184,20 @@ em{font-style:normal;color:var(--green)}
 <!-- 3 · Why it works -->
 <section class="slide" id="s3">
   <div class="tag in">Why you can trust it</div>
-  <h2 class="in">It can't <em>flatter itself.</em></h2>
+  <h2 class="in">Every forecast must beat <em>a lazy guess.</em></h2>
   <div class="timeline in">
     <div class="tl"><small>9 Feb 2023</small><strong>The call is written down</strong><span>“Up over the next five days”</span></div>
     <div class="arr">→</div>
     <div class="tl"><small>16 Feb 2023</small><strong>The real price decides</strong><span>Right or wrong, no excuses</span></div>
     <div class="arr">→</div>
-    <div class="tl lock"><small>Forever</small><strong>Scored, never rewritten</strong><span>Against “the market always goes up”</span></div>
+    <div class="tl lock"><small>Forever</small><strong>Scored, never rewritten</strong><span>No one can fix it afterwards</span></div>
   </div>
-  <div class="proof in">
-    <div class="big"><span class="n-bugs">18</span><small>/18</small></div>
-    <p>bugs I planted on purpose. <b>My <span class="n-tests">51</span> tests caught every one.</b><br>
-    And my own model gets no favours: over <b class="n-calls">2,871</b> calls it is <b>no better than “always up”</b>, and the app says so.</p>
+  <div class="trio in">
+    <div class="tc"><small>The lazy guess</small><div class="tbig">“Up.” Always.</div><p>Never thinks. Just says “up” every time. Right <b>55%</b> of the time.</p><div class="meter"><i style="width:55%"></i></div></div>
+    <div class="tc"><small>My own model</small><div class="tbig">52%</div><p>It thinks hard, and still <b>doesn't beat</b> the lazy guess. The app says so.</p><div class="meter"><i style="width:52%;background:var(--violet)"></i></div></div>
+    <div class="tc ok"><small>I tested my tests</small><div class="tbig"><span class="n-bugs">18</span>/18</div><p>I broke my own app 18 times on purpose. My <b class="n-tests">51</b> tests caught <b>every break</b>.</p></div>
   </div>
-  <div class="foot"><span>MarketLens</span><span>3 / 5</span></div>
+  <div class="foot"><span>Five-day calls on stocks, bonds and gold, 2023 to 2026: <b class="n-calls">2,871</b> calls</span><span>3 / 5</span></div>
 </section>
 
 <!-- 4 · What I learned -->
@@ -191,8 +205,8 @@ em{font-style:normal;color:var(--green)}
   <div class="tag in">What I learned</div>
   <h2 class="in" style="font-size:88px">I stopped trying to<br><em>make my model win.</em></h2>
   <div class="quote in">
-    <p>“MarketLens is a tool that measures whether any model beats the baselines, <em>not a model that has to beat them.</em>”</p>
-    <cite>My decision in the project's planning log, 11 October 2026</cite>
+    <p>MarketLens doesn't have to make the best forecast. <em>Its job is to check whether any forecast beats a lazy guess.</em></p>
+    <cite>My decision in my planning log, 11 October 2026, in plain words</cite>
   </div>
   <p class="lead in" style="margin-top:40px;font-size:34px">Keep tweaking until something wins, and something will, <b>by luck</b>.</p>
   <div class="foot"><span>MarketLens</span><span>4 / 5</span></div>
