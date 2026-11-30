@@ -19,10 +19,9 @@ PLANNING_LOG.md lines 60, 94 and 101.
 
 > If you're new to investing, three things stop you.
 > Where do I even start? Real money is an expensive teacher: your first mistakes cost you.
-> And every tip you hear, from a friend, a video, an app, sounds sure: "this will go up."
-> But was it ever right?
+> And every tip you hear, from a friend, a video, an app, sounds sure: "It will go up, trust me."
+> The one question nobody asks is: how often was that right?
 >
-> "It will go up, trust me." The one question nobody asks is: how often was that right?
 > MarketLens is for exactly that beginner.
 > Real prices. No real money. And check the record before you trust a tip.
 
@@ -84,7 +83,7 @@ PLANNING_LOG.md lines 60, 94 and 101.
 ### Delivery notes
 
 - Don't read the slides: they hold the pictures, you tell the story (the instructor's Session 10 advice).
-- Pause after "how often were they right before?" (slide 1) and after "Eighteen times." (slide 3).
+- Pause after "how often was that right?" (slide 1) and after "Eighteen times." (slide 3).
 - If you run long, cut slide 2's last two lines first.
 - Possible questions:
   - *"Why not on the phone?"* It's a local app; the page and the video work on a phone.
